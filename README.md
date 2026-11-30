@@ -2,7 +2,7 @@
 
  ## Gameplay
 
-![Pong gameplay](assets/gameplay.gif)
+![Pong gameplay](gameplay.gif)
 
 This is a simple, terminal-based recreation of the classic Pong game, written in C. It uses basic character-based rendering and keyboard input to create a playable, retro-style arcade experience — right in your terminal!
  Features:
