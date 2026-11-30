@@ -50,6 +50,12 @@ gcc -o pong pong.c
     Does not use graphics — purely text-based
 
     Great for learning real-time input and terminal manipulation in C
+    
+    ## Known Limitations
+
+    Game speed is currently frame-dependent and may vary
+    across systems. A time-based gameplay implementation
+    is planned for a future update. 
 
  License
 

@@ -16,6 +16,7 @@
 #include<stdlib.h>
 #include<time.h>
 #include<windows.h>
+#include<conio.h>
 
 #define ENTER 13
 #define ESC 27
